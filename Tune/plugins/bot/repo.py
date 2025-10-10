@@ -20,11 +20,11 @@ async def show_repo(_, msg):
     buttons = [
         [InlineKeyboardButton("➕ ᴀᴅᴅ ᴍᴇ ʙᴀʙʏ ✨", url=f"https://t.me/{BOT_USERNAME}?startgroup=true")],
         [
-            InlineKeyboardButton("👑 ᴏᴡɴᴇʀ", url="https://t.me/llVAMPIRE_KINGlll"),
-            InlineKeyboardButton("💬 ꜱᴜᴘᴘᴏʀᴛ", url="https://t.me/lllVAMPIRE_UPDATElll")
+            InlineKeyboardButton("👑 ᴏᴡɴᴇʀ", url="https://t.me/lllVAMPIRE_KINGll"),
+            InlineKeyboardButton("💬 ꜱᴜᴘᴘᴏʀᴛ", url="https://t.me/llDPZ_EDITIXll")
         ],h
         [
-            InlineKeyboardButton("🛠️ ꜱᴜᴘᴘᴏʀᴛ ᴄʜᴀᴛ", url="https://t.me/lllVAMPIRE_UPDATElll"),
+            InlineKeyboardButton("🛠️ ꜱᴜᴘᴘᴏʀᴛ ᴄʜᴀᴛ", url="https://t.me/llDPZ_EDITIXll"),
             InlineKeyboardButton("🎵 ɢɪᴛʜᴜʙ", url="https://github.com/CyberPixelPro/AviaxMusic")
         ]
     ]
