@@ -25,7 +25,7 @@ async def show_repo(_, msg):
         ],h
         [
             InlineKeyboardButton("🛠️ ꜱᴜᴘᴘᴏʀᴛ ᴄʜᴀᴛ", url="https://t.me/llDPZ_EDITIXll"),
-            InlineKeyboardButton("🎵 ɢɪᴛʜᴜʙ", url="https://github.com/vampirekingop07/lovelymusic")
+            InlineKeyboardButton("🎵 ɢɪᴛʜᴜʙ", url="https://github.com/CertifiedCoders/TuneViaBot")
         ]
     ]
 
